@@ -1,0 +1,5 @@
+{
+  "name": "ClipKeep 5",
+  "description": "A production-ready Chrome Extension that maintains your 5 most recent clipboard items (text, links, and images) with a modern React UI.",
+  "requestFramePermissions": []
+}
